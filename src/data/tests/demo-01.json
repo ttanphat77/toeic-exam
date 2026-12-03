@@ -1,0 +1,339 @@
+{
+  "schemaVersion": 1,
+  "id": "demo-01",
+  "title": "Đề mẫu 01",
+  "status": "draft",
+  "sections": [
+    {
+      "kind": "listening",
+      "timeLimitMinutes": 45,
+      "audio": "listening.wav",
+      "parts": [
+        {
+          "part": 1,
+          "groups": [
+            {
+              "image": { "src": "p1-001.jpg", "width": 750, "height": 563 },
+              "clip": { "start": 11.09, "end": 36.16 },
+              "transcript": "W: (A) A laptop has been placed on a desk.\n(B) A man is typing on a keyboard.\n(C) Some books are stacked on the floor.\n(D) A window is being cleaned.",
+              "questions": [
+                {
+                  "number": 1,
+                  "answer": "A",
+                  "explanation": "Tranh chỉ có đồ vật, không có người. Vì vậy loại (B) và (D). Chiếc laptop đang nằm trên bàn, nên chọn **(A)**."
+                }
+              ]
+            },
+            {
+              "image": { "src": "p1-002.jpg", "width": 750, "height": 563 },
+              "clip": { "start": 36.16, "end": 61.18 },
+              "transcript": "W: (A) A cyclist is riding along a path.\n(B) A bicycle is parked next to a bench.\n(C) Some leaves are being swept.\n(D) A bench is being painted.",
+              "questions": [
+                {
+                  "number": 2,
+                  "answer": "B",
+                  "explanation": "Chiếc xe đạp đang dựng cạnh ghế băng và không có ai đạp xe. Vì vậy chọn **(B)**."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "part": 2,
+          "groups": [
+            {
+              "clip": { "start": 70.94, "end": 91.12 },
+              "transcript": "M: When does the marketing meeting start?\nW: (A) In the conference room.\n(B) At ten thirty.\n(C) Yes, I met him yesterday.",
+              "questions": [
+                {
+                  "number": 7,
+                  "answer": "B",
+                  "explanation": "Câu hỏi **When** hỏi về thời gian. Chỉ (B) nói đến thời gian."
+                }
+              ]
+            },
+            {
+              "clip": { "start": 91.12, "end": 112.28 },
+              "transcript": "W: Who is responsible for ordering office supplies?\nM: (A) Ms. Patel handles that.\n(B) Some paper and pens.\n(C) It was delivered on Monday.",
+              "questions": [
+                {
+                  "number": 8,
+                  "answer": "A",
+                  "explanation": "Câu hỏi **Who** hỏi về người. (A) trả lời bằng tên người phụ trách."
+                }
+              ]
+            },
+            {
+              "clip": { "start": 112.28, "end": 133.84 },
+              "transcript": "M: Would you like me to print the report for you?\nW: (A) The printer on the second floor.\n(B) It's about the sales figures.\n(C) Thanks, that would be helpful.",
+              "questions": [
+                {
+                  "number": 9,
+                  "answer": "C",
+                  "explanation": "Đây là lời đề nghị giúp đỡ. Cách đáp tự nhiên là cảm ơn và nhận lời, nên chọn **(C)**. (A) dùng lại từ *print* để gây nhiễu."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "part": 3,
+          "groups": [
+            {
+              "clip": { "start": 143.51, "end": 225.96 },
+              "transcript": "W: Hi, I'm calling about the apartment on Maple Street that's listed on your Web site. Is it still available?\nM: Yes, it is. It has two bedrooms and a large kitchen, and it's only a five-minute walk from the train station.\nW: That sounds great. I work downtown, so being close to the station is important. Could I see it this weekend?\nM: Sure. I can show it to you on Saturday morning. Please bring a copy of your photo ID when you come.",
+              "questions": [
+                {
+                  "number": 32,
+                  "prompt": "What is the woman calling about?",
+                  "options": ["A job opening", "An apartment rental", "A train schedule", "A restaurant reservation"],
+                  "answer": "B",
+                  "explanation": "Người phụ nữ nói *I'm calling about the apartment on Maple Street*."
+                },
+                {
+                  "number": 33,
+                  "prompt": "Why is the location important to the woman?",
+                  "options": ["She works downtown.", "She does not have a car.", "She has young children.", "She enjoys walking."],
+                  "answer": "A",
+                  "explanation": "Người phụ nữ nói *I work downtown, so being close to the station is important*."
+                },
+                {
+                  "number": 34,
+                  "prompt": "What does the man ask the woman to bring?",
+                  "options": ["A deposit", "A reference letter", "A photo ID", "A floor plan"],
+                  "answer": "C",
+                  "explanation": "Người đàn ông nói *Please bring a copy of your photo ID*."
+                }
+              ]
+            },
+            {
+              "image": { "src": "p3-062-064.jpg", "width": 834, "height": 431 },
+              "clip": { "start": 225.96, "end": 311.7 },
+              "transcript": "M: Hi, Lena. Are you going to any of the training workshops on Friday?\nW: Yes. I signed up for the public speaking session. I have to give a presentation to our clients next month, so I want to prepare.\nM: Good idea. Just so you know, that workshop has been moved. The room on the first floor is being repainted, so it'll be held in Room 202 instead.\nW: Thanks for letting me know. I'll update my calendar now.",
+              "questions": [
+                {
+                  "number": 62,
+                  "prompt": "Why does the woman want to attend a workshop?",
+                  "options": ["She is applying for a promotion.", "She will give a presentation.", "She is new to the company.", "She wants to lead a team."],
+                  "answer": "B",
+                  "explanation": "Người phụ nữ nói *I have to give a presentation to our clients next month*."
+                },
+                {
+                  "number": 63,
+                  "prompt": "Look at the graphic. Which room was originally scheduled for the woman's workshop?",
+                  "options": ["Room 101", "Room 102", "Room 201", "Room 202"],
+                  "answer": "B",
+                  "explanation": "Người phụ nữ học Public Speaking. Theo lịch, lớp này ban đầu ở **Room 102**. Sau đó lớp chuyển sang Room 202."
+                },
+                {
+                  "number": 64,
+                  "prompt": "What will the woman most likely do next?",
+                  "options": ["Call a client", "Visit Room 202", "Update her calendar", "Paint a room"],
+                  "answer": "C",
+                  "explanation": "Người phụ nữ nói *I'll update my calendar now*."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "part": 4,
+          "groups": [
+            {
+              "clip": { "start": 320.4, "end": 391.65 },
+              "transcript": "W: Good morning, and welcome to Riverside Museum. Before we begin today's tour, I'd like to remind everyone that photography is not permitted in the main gallery. The tour will last about an hour, and we'll finish at the museum café, where you can use the coupon in your welcome packet for a free drink. If you need anything during the tour, please let me know.",
+              "questions": [
+                {
+                  "number": 71,
+                  "prompt": "Where is the talk most likely taking place?",
+                  "options": ["At a museum", "At a café", "At a photography studio", "At a train station"],
+                  "answer": "A",
+                  "explanation": "Người nói chào mừng khách đến *Riverside Museum*."
+                },
+                {
+                  "number": 72,
+                  "prompt": "What are the listeners reminded about?",
+                  "options": ["A schedule change", "A photography rule", "A ticket price", "A lost item"],
+                  "answer": "B",
+                  "explanation": "Người nói nhắc rằng *photography is not permitted in the main gallery*."
+                },
+                {
+                  "number": 73,
+                  "prompt": "What can the listeners receive at the café?",
+                  "options": ["A free drink", "A guidebook", "A discount on souvenirs", "A tour map"],
+                  "answer": "A",
+                  "explanation": "Phiếu trong túi chào mừng dùng để nhận *a free drink* ở quán cà phê."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "reading",
+      "timeLimitMinutes": 20,
+      "parts": [
+        {
+          "part": 5,
+          "groups": [
+            {
+              "questions": [
+                {
+                  "number": 101,
+                  "prompt": "All staff must submit their timesheets {{blank}} Friday at noon.",
+                  "options": ["by", "until", "among", "since"],
+                  "answer": "A",
+                  "explanation": "**by** + mốc thời gian chỉ hạn chót. **until** chỉ một hành động kéo dài đến mốc đó, nên không hợp với *submit*."
+                }
+              ]
+            },
+            {
+              "questions": [
+                {
+                  "number": 102,
+                  "prompt": "Ms. Tanaka asked her assistant to review the contract {{blank}} before sending it to the client.",
+                  "options": ["careful", "carefully", "care", "carefulness"],
+                  "answer": "B",
+                  "explanation": "Chỗ trống cần một trạng từ để bổ nghĩa cho động từ *review*."
+                }
+              ]
+            },
+            {
+              "questions": [
+                {
+                  "number": 103,
+                  "prompt": "The new software allows employees to access their files {{blank}} they are working from home.",
+                  "options": ["despite", "even if", "because of", "instead"],
+                  "answer": "B",
+                  "explanation": "Sau chỗ trống là một mệnh đề, nên cần một liên từ. *despite* và *because of* là giới từ. *instead* là trạng từ."
+                }
+              ]
+            },
+            {
+              "questions": [
+                {
+                  "number": 104,
+                  "prompt": "Due to high demand, the {{blank}} deadline for the annual conference has been extended until March 15.",
+                  "options": ["register", "registered", "registration", "registers"],
+                  "answer": "C",
+                  "explanation": "*registration deadline* là một cụm danh từ ghép, nghĩa là hạn đăng ký."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "part": 6,
+          "groups": [
+            {
+              "documents": [
+                { "src": "p6-131-134-1.jpg", "label": "notice", "width": 1112, "height": 464 }
+              ],
+              "questions": [
+                {
+                  "number": 131,
+                  "options": ["from", "between", "during", "within"],
+                  "answer": "A",
+                  "explanation": "Cấu trúc **from** ... **to** ... chỉ một khoảng thời gian."
+                },
+                {
+                  "number": 132,
+                  "options": [
+                    "The lot is a short walk from the main entrance.",
+                    "The repairs were completed ahead of schedule.",
+                    "Monthly parking fees will increase in June.",
+                    "Tenants must vacate their offices by May 2."
+                  ],
+                  "answer": "A",
+                  "explanation": "Câu trước nói về bãi đỗ xe trên phố Elm. Câu (A) nói tiếp về bãi đỗ xe đó."
+                },
+                {
+                  "number": 133,
+                  "options": ["distributes", "will be distributed", "has distributed", "distributing"],
+                  "answer": "B",
+                  "explanation": "Giấy phép được phát bởi người quản lý, nên cần thể bị động. Việc phát diễn ra vào ngày 1/5 sắp tới, nên dùng thì tương lai."
+                },
+                {
+                  "number": 134,
+                  "options": ["inconvenience", "inconvenient", "inconveniently", "inconvenienced"],
+                  "answer": "A",
+                  "explanation": "Sau *any* cần một danh từ. Cụm *apologize for any inconvenience* rất hay gặp."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "part": 7,
+          "groups": [
+            {
+              "documents": [
+                { "src": "p7-147-148-1.jpg", "label": "text-message chain", "width": 1112, "height": 456 }
+              ],
+              "questions": [
+                {
+                  "number": 147,
+                  "prompt": "What problem does Mr. Ruiz mention?",
+                  "options": ["A printer is not working.", "A meeting was canceled.", "He forgot his password.", "A delivery is late."],
+                  "answer": "A",
+                  "explanation": "Mr. Ruiz viết *the printer in the copy room is jammed again*."
+                },
+                {
+                  "number": 148,
+                  "prompt": "At 9:05 A.M., what does Mr. Ruiz mean when he writes, \"I tried\"?",
+                  "options": ["He already contacted Daniel.", "He was unable to use the online system.", "He fixed the printer himself.", "He called extension 418."],
+                  "answer": "B",
+                  "explanation": "Mr. Ruiz đã thử gửi yêu cầu qua intranet, nhưng trang web bị lỗi."
+                }
+              ]
+            },
+            {
+              "documents": [
+                { "src": "p7-176-180-1.jpg", "label": "e-mail", "width": 1112, "height": 696 },
+                { "src": "p7-176-180-2.jpg", "label": "invoice", "width": 945, "height": 670 }
+              ],
+              "questions": [
+                {
+                  "number": 176,
+                  "prompt": "Why did Ms. Lopez send the e-mail?",
+                  "options": ["To confirm a shipment", "To request a payment", "To announce a new product", "To apologize for a billing error"],
+                  "answer": "A",
+                  "explanation": "Email báo rằng hàng *were shipped this morning*."
+                },
+                {
+                  "number": 177,
+                  "prompt": "According to the e-mail, when should the order arrive?",
+                  "options": ["Today", "Within three business days", "Next month", "After a payment is received"],
+                  "answer": "B",
+                  "explanation": "Email viết *should arrive within three business days*."
+                },
+                {
+                  "number": 178,
+                  "prompt": "What is indicated about the desk lamps?",
+                  "options": ["They will be shipped later.", "They were discontinued.", "They are on sale.", "They were damaged."],
+                  "answer": "A",
+                  "explanation": "Cả email và hóa đơn đều nói đèn bàn hết hàng và sẽ được gửi riêng sau."
+                },
+                {
+                  "number": 179,
+                  "prompt": "How much is the shipping charge on the invoice?",
+                  "options": ["$12.00", "$22.50", "$64.00", "$85.00"],
+                  "answer": "A",
+                  "explanation": "Dòng *Shipping* trên hóa đơn ghi $12.00."
+                },
+                {
+                  "number": 180,
+                  "prompt": "In the e-mail, the word \"note\" in paragraph 2 is closest in meaning to",
+                  "options": ["write", "observe", "sign", "remember"],
+                  "answer": "B",
+                  "explanation": "*Please note that* nghĩa là xin lưu ý rằng, gần nghĩa nhất với *observe*."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
